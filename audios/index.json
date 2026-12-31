@@ -1,79 +1,298 @@
 {
-  "version": 1,
-  "updated": "2026-12-31",
-  "packs": [
+ "version": 2,
+ "updated": "2026-12-31",
+ "packs": [
+  {
+   "key": "en-3-1",
+   "subject": "en",
+   "grade": "三年级",
+   "term": "上册",
+   "name": "三年级上册 · 沪教版英语听力",
+   "size": 19290276,
+   "files": [
     {
-      "key": "en-3-1",
-      "subject": "en",
-      "grade": "三年级",
-      "term": "上册",
-      "name": "三年级上册 · 沪教版（英语听力）",
-      "size": 19290924,
-      "files": [
-        {
-          "unit": 1,
-          "name": "Unit 1 - How do we feel",
-          "file": "en/3-1/listen_u1.mp3",
-          "dur": 314,
-          "size": 1885292
-        },
-        {
-          "unit": 2,
-          "name": "Unit 2 - What's interesting about families",
-          "file": "en/3-1/listen_u2.mp3",
-          "dur": 342,
-          "size": 2054420
-        },
-        {
-          "unit": 3,
-          "name": "Unit 3 - What do we look like",
-          "file": "en/3-1/listen_u3.mp3",
-          "dur": 283,
-          "size": 1700396
-        },
-        {
-          "unit": 4,
-          "name": "Unit 4 - How do we have fun",
-          "file": "en/3-1/listen_u4.mp3",
-          "dur": 299,
-          "size": 1796516
-        },
-        {
-          "unit": 5,
-          "name": "Unit 5 - What do we eat",
-          "file": "en/3-1/listen_u5.mp3",
-          "dur": 323,
-          "size": 1940372
-        },
-        {
-          "unit": 6,
-          "name": "Unit 6 - What do we like about small animals",
-          "file": "en/3-1/listen_u6.mp3",
-          "dur": 370,
-          "size": 2218148
-        },
-        {
-          "unit": 7,
-          "name": "Unit 7 - What do we know about weather",
-          "file": "en/3-1/listen_u7.mp3",
-          "dur": 358,
-          "size": 2146436
-        },
-        {
-          "unit": 8,
-          "name": "Unit 8 - Why do we like birthdays",
-          "file": "en/3-1/listen_u8.mp3",
-          "dur": 380,
-          "size": 2279276
-        },
-        {
-          "unit": 0,
-          "name": "Word list - 附录单词表",
-          "file": "en/3-1/listen_words.mp3",
-          "dur": 545,
-          "size": 3270068
-        }
-      ]
+     "unit": 1,
+     "file": "en/3-1/listen_u1.mp3",
+     "size": 1885076,
+     "dur": 314,
+     "name": "Unit 1 - How do we feel"
+    },
+    {
+     "unit": 2,
+     "file": "en/3-1/listen_u2.mp3",
+     "size": 2054420,
+     "dur": 342,
+     "name": "Unit 2 - What's interesting about families"
+    },
+    {
+     "unit": 3,
+     "file": "en/3-1/listen_u3.mp3",
+     "size": 1700180,
+     "dur": 283,
+     "name": "Unit 3 - What do we look like"
+    },
+    {
+     "unit": 4,
+     "file": "en/3-1/listen_u4.mp3",
+     "size": 1796516,
+     "dur": 299,
+     "name": "Unit 4 - How do we have fun"
+    },
+    {
+     "unit": 5,
+     "file": "en/3-1/listen_u5.mp3",
+     "size": 1940372,
+     "dur": 323,
+     "name": "Unit 5 - What do we eat"
+    },
+    {
+     "unit": 6,
+     "file": "en/3-1/listen_u6.mp3",
+     "size": 2218148,
+     "dur": 369,
+     "name": "Unit 6 - What do we like about small animals"
+    },
+    {
+     "unit": 7,
+     "file": "en/3-1/listen_u7.mp3",
+     "size": 2146436,
+     "dur": 357,
+     "name": "Unit 7 - What do we know about weather"
+    },
+    {
+     "unit": 8,
+     "file": "en/3-1/listen_u8.mp3",
+     "size": 2279276,
+     "dur": 379,
+     "name": "Unit 8 - Why do we like birthdays"
+    },
+    {
+     "unit": 0,
+     "file": "en/3-1/listen_words.mp3",
+     "size": 3269852,
+     "dur": 544,
+     "name": "Word list - 附录单词表"
     }
-  ]
+   ]
+  },
+  {
+   "key": "en-3-2",
+   "subject": "en",
+   "grade": "三年级",
+   "term": "下册",
+   "name": "三年级下册 · 沪教版英语听力",
+   "size": 22091580,
+   "files": [
+    {
+     "unit": 1,
+     "file": "en/3-2/listen_u1.mp3",
+     "size": 2668076,
+     "dur": 444,
+     "name": "Unit 1"
+    },
+    {
+     "unit": 2,
+     "file": "en/3-2/listen_u2.mp3",
+     "size": 2078180,
+     "dur": 346,
+     "name": "Unit 2"
+    },
+    {
+     "unit": 3,
+     "file": "en/3-2/listen_u3.mp3",
+     "size": 2492900,
+     "dur": 415,
+     "name": "Unit 3"
+    },
+    {
+     "unit": 4,
+     "file": "en/3-2/listen_u4.mp3",
+     "size": 2241260,
+     "dur": 373,
+     "name": "Unit 4"
+    },
+    {
+     "unit": 5,
+     "file": "en/3-2/listen_u5.mp3",
+     "size": 2228516,
+     "dur": 371,
+     "name": "Unit 5"
+    },
+    {
+     "unit": 6,
+     "file": "en/3-2/listen_u6.mp3",
+     "size": 2343860,
+     "dur": 390,
+     "name": "Unit 6"
+    },
+    {
+     "unit": 7,
+     "file": "en/3-2/listen_u7.mp3",
+     "size": 2555756,
+     "dur": 425,
+     "name": "Unit 7"
+    },
+    {
+     "unit": 8,
+     "file": "en/3-2/listen_u8.mp3",
+     "size": 2477780,
+     "dur": 412,
+     "name": "Unit 8"
+    },
+    {
+     "unit": 0,
+     "file": "en/3-2/listen_words.mp3",
+     "size": 3005252,
+     "dur": 500,
+     "name": "Word list"
+    }
+   ]
+  },
+  {
+   "key": "en-4-1",
+   "subject": "en",
+   "grade": "四年级",
+   "term": "上册",
+   "name": "四年级上册 · 沪教版英语听力",
+   "size": 21202524,
+   "files": [
+    {
+     "unit": 1,
+     "file": "en/4-1/listen_u1.mp3",
+     "size": 2412116,
+     "dur": 401,
+     "name": "Unit 1"
+    },
+    {
+     "unit": 2,
+     "file": "en/4-1/listen_u2.mp3",
+     "size": 1870820,
+     "dur": 311,
+     "name": "Unit 2"
+    },
+    {
+     "unit": 3,
+     "file": "en/4-1/listen_u3.mp3",
+     "size": 2315996,
+     "dur": 385,
+     "name": "Unit 3"
+    },
+    {
+     "unit": 4,
+     "file": "en/4-1/listen_u4.mp3",
+     "size": 2246228,
+     "dur": 374,
+     "name": "Unit 4"
+    },
+    {
+     "unit": 5,
+     "file": "en/4-1/listen_u5.mp3",
+     "size": 2255732,
+     "dur": 375,
+     "name": "Unit 5"
+    },
+    {
+     "unit": 6,
+     "file": "en/4-1/listen_u6.mp3",
+     "size": 1866068,
+     "dur": 310,
+     "name": "Unit 6"
+    },
+    {
+     "unit": 7,
+     "file": "en/4-1/listen_u7.mp3",
+     "size": 1743596,
+     "dur": 290,
+     "name": "Unit 7"
+    },
+    {
+     "unit": 8,
+     "file": "en/4-1/listen_u8.mp3",
+     "size": 2137364,
+     "dur": 356,
+     "name": "Unit 8"
+    },
+    {
+     "unit": 0,
+     "file": "en/4-1/listen_words.mp3",
+     "size": 4354604,
+     "dur": 725,
+     "name": "Word list"
+    }
+   ]
+  },
+  {
+   "key": "en-4-2",
+   "subject": "en",
+   "grade": "四年级",
+   "term": "下册",
+   "name": "四年级下册 · 沪教版英语听力",
+   "size": 21476844,
+   "files": [
+    {
+     "unit": 1,
+     "file": "en/4-2/listen_u1.mp3",
+     "size": 2417084,
+     "dur": 402,
+     "name": "Unit 1"
+    },
+    {
+     "unit": 2,
+     "file": "en/4-2/listen_u2.mp3",
+     "size": 2117924,
+     "dur": 352,
+     "name": "Unit 2"
+    },
+    {
+     "unit": 3,
+     "file": "en/4-2/listen_u3.mp3",
+     "size": 2455748,
+     "dur": 409,
+     "name": "Unit 3"
+    },
+    {
+     "unit": 4,
+     "file": "en/4-2/listen_u4.mp3",
+     "size": 2627900,
+     "dur": 437,
+     "name": "Unit 4"
+    },
+    {
+     "unit": 5,
+     "file": "en/4-2/listen_u5.mp3",
+     "size": 2270636,
+     "dur": 378,
+     "name": "Unit 5"
+    },
+    {
+     "unit": 6,
+     "file": "en/4-2/listen_u6.mp3",
+     "size": 2265236,
+     "dur": 377,
+     "name": "Unit 6"
+    },
+    {
+     "unit": 7,
+     "file": "en/4-2/listen_u7.mp3",
+     "size": 2435444,
+     "dur": 405,
+     "name": "Unit 7"
+    },
+    {
+     "unit": 8,
+     "file": "en/4-2/listen_u8.mp3",
+     "size": 2026772,
+     "dur": 337,
+     "name": "Unit 8"
+    },
+    {
+     "unit": 0,
+     "file": "en/4-2/listen_words.mp3",
+     "size": 2860100,
+     "dur": 476,
+     "name": "Word list"
+    }
+   ]
+  }
+ ]
 }
